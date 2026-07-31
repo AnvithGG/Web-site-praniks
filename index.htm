@@ -4,143 +4,121 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="description" content="PRANIKS — premium fashion collections for men, women & kids. Quality clothing, modern styles, trusted service.">
 <title>PRANIKS | The Standard Men's, Women's & Kids' Collections</title>
+
+<!-- Preconnect for faster font load -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="icon" href="favicon.ico" type="image/x-icon">
 
 <link rel="stylesheet" href="style.css">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Load script with defer so it runs after parsing -->
+<script src="script.js" defer></script>
 
 </head>
 
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
 <header>
+  <div class="logo">
+    PRANIKS
+  </div>
 
-<div class="logo">
-PRANIKS
-</div>
+  <!-- Menu toggle for mobile -->
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
 
-<nav>
-
-<a href="#home">Home</a>
-
-<a href="#about">About</a>
-
-<a href="#collection">Collection</a>
-
-<a href="#contact">Contact</a>
-
-</nav>
-
+  <nav role="navigation" aria-label="Main Navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#collection">Collection</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
+
+<main id="main">
 
 <section class="hero" id="home">
 
-<div class="overlay"></div>
+  <div class="overlay"></div>
 
-<div class="hero-content">
-
-<h1>PRANIKS</h1>
-
-<p>The Standard Men's, Women's & Kids' Collections</p>
-
-<a href="#collection" class="btn">
-Explore Collection
-</a>
-
-</div>
+  <div class="hero-content">
+    <h1>PRANIKS</h1>
+    <p>The Standard Men's, Women's &amp; Kids' Collections</p>
+    <a href="#collection" class="btn">Explore Collection</a>
+  </div>
 
 </section>
 
-<section id="about" class="about">
+<section id="about" class="about reveal">
 
-<h2>About PRANIKS</h2>
+  <h2>About PRANIKS</h2>
 
-<p>
+  <p>
+    Welcome to <strong>PRANIKS</strong>.
+    Discover premium fashion for Men, Women and Kids.
+    Quality clothing. Modern styles. Trusted service.
+  </p>
 
-Welcome to <strong>PRANIKS</strong>.
-
-Discover premium fashion for Men, Women and Kids.
-
-Quality clothing. Modern styles. Trusted service.
-
-</p>
-
-<div class="about-gallery">
-
-<img src="shop1.jpg" alt="Shop">
-
-<img src="shop2.jpg" alt="Showroom">
-
-</div>
+  <div class="about-gallery">
+    <img src="shop1.jpg" alt="Shop">
+    <img src="shop2.jpg" alt="Showroom">
+  </div>
 
 </section>
 
-<section id="collection">
+<section id="collection" class="reveal">
 
-<h2 class="title">
-Latest Collection
-</h2>
+  <h2 class="title">Latest Collection</h2>
 
-<div class="gallery">
+  <div class="gallery">
 
-<div class="card">
+    <div class="card reveal">
+      <img src="shirt1.jpg" alt="Premium Shirt">
+      <h3>Premium Shirt</h3>
+    </div>
 
-<img src="shirt1.jpg" alt="Premium Shirt">
+    <div class="card reveal">
+      <img src="shirt2.jpg" alt="New Arrival">
+      <h3>New Arrival</h3>
+    </div>
 
-<h3>Premium Shirt</h3>
+    <div class="card reveal">
+      <!-- fixed path -->
+      <img src="shop3.jpg" alt="Visit Our Store">
+      <h3>Visit Our Store</h3>
+    </div>
 
-</div>
-
-<div class="card">
-
-<img src="shirt2.jpg" alt="New Arrival">
-
-<h3>New Arrival</h3>
-
-</div>
-
-<div class="card">
-
-<img src="../shop3.jpg" alt="Visit Our Store">
-
-<h3>Visit Our Store</h3>
-
-</div>
-
-</div>
+  </div>
 
 </section>
 
-<footer id="contact">
-
-<h2>PRANIKS</h2>
-
-<p>The Standard Men's, Women's & Kids' Collections</p>
-
-<p>📞 +91 7019876224</p>
-
-<p>💬 Order through WhatsApp</p>
-
+<footer id="contact" class="reveal">
+  <h2>PRANIKS</h2>
+  <p>The Standard Men's, Women's &amp; Kids' Collections</p>
+  <p>📞 +91 7019876224</p>
+  <p>💬 Order through WhatsApp</p>
 </footer>
 
+<!-- Floating action links -->
 <a class="whatsapp"
-href="https://wa.me/917019876224?text=Hi%20PRANIKS,%20I'm%20interested%20in%20your%20collection."
-target="_blank">
-
-💬
-
+   href="https://wa.me/917019876224?text=Hi%20PRANIKS,%20I'm%20interested%20in%20your%20collection."
+   target="_blank" rel="noopener noreferrer"
+   aria-label="Message us on WhatsApp">
+  💬
 </a>
 
 <a class="call"
-href="tel:+917019876224">
-
-📞
-
+   href="tel:+917019876224"
+   aria-label="Call PRANIKS">
+  📞
 </a>
 
-<script src="script.js"></script>
+</main>
 
 </body>
 </html>
